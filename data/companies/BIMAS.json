@@ -12,15 +12,15 @@
   "freeFloat": 67.4,
   "ipoDate": "2005-07-15",
   "price": {
-    "last": 370.25,
-    "change": -4.0,
-    "changePercent": -1.07,
+    "last": 359.75,
+    "change": -8.25,
+    "changePercent": -2.24,
     "open": 702.0,
     "high": 705.0,
     "low": 670.0,
-    "volume": 3267728974,
+    "volume": 2638677472,
     "marketCap": 423300000000,
-    "updatedAt": "2026-11-24"
+    "updatedAt": "2026-11-25"
   },
   "ratios": {
     "pe": 35.91,
