@@ -9,13 +9,13 @@
   "freeFloat": 0,
   "ipoDate": "",
   "price": {
-    "last": 37.38,
-    "change": 2.36,
-    "changePercent": 6.74,
+    "last": 36.6,
+    "change": -0.78,
+    "changePercent": -2.09,
     "open": 0,
     "high": 0,
     "low": 0,
-    "volume": 9732508,
+    "volume": 4352314,
     "marketCap": 0,
     "updatedAt": "2026-11-27"
   },
