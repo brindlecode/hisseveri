@@ -12,15 +12,15 @@
   "freeFloat": 49.3,
   "ipoDate": "1986-01-02",
   "price": {
-    "last": 32.66,
-    "change": 2.06,
-    "changePercent": 6.73,
+    "last": 30.6,
+    "change": -2.06,
+    "changePercent": -6.31,
     "open": 27.8,
     "high": 27.95,
     "low": 26.7,
-    "volume": 2546859596,
+    "volume": 6197510617,
     "marketCap": 195300000000,
-    "updatedAt": "2026-12-01"
+    "updatedAt": "2026-12-02"
   },
   "ratios": {
     "pe": 18.8,
