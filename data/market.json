@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T21:18:51.762627",
+  "updatedAt": "2026-12-25T20:55:15.383809",
   "bist100": {
-    "value": 10967.74,
-    "change": 38.15,
-    "changePercent": 0.35
+    "value": 11073.51,
+    "change": -20.93,
+    "changePercent": -0.19
   },
   "usdTry": {
     "value": 0,
